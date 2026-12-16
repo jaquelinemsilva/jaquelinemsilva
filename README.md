@@ -3,10 +3,10 @@
 ![](https://komarev.com/ghpvc/?username=jaquelinemsilva&label=Visualizações+do+Perfil&color=ff69b4&style=for-the-badge)
 
 <p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=77DD77&size=28&center=false&vCenter=true&width=700&lines=Desenvolvedora+Full-Stack;Estudante+de+ADS;Graduada+em+Biomedicina;Apaixonada+por+Tecnologia+💚" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=77DD77&size=28&center=false&vCenter=true&width=700&lines=Desenvolvedora+Back-End;Estudante+de+ADS;Graduada+em+Biomedicina;Apaixonada+por+Tecnologia+💚" />
 </p>
 
-💻 Desenvolvedora Full-Stack na THEORIC Cosméticos  
+💻 Desenvolvedora Back-End & Dados na THEORIC Cosméticos  
 🎓 Estudante de Análise e Desenvolvimento de Sistemas — FATEC Carapicuíba  
 🔬 Graduada em Biomedicina — UNINOVE  
 📍 São Paulo, Brasil  
@@ -17,7 +17,7 @@
 
 ✨ Em transição de carreira da Biomedicina para Tecnologia  
 🚀 Apaixonada por desenvolvimento, automações e soluções criativas  
-🌱 Atualmente aprofundando meus conhecimentos em desenvolvimento Full-Stack  
+🌱 Atualmente aprofundando meus conhecimentos em desenvolvimento Back-End & Dados  
 
 ---
 
